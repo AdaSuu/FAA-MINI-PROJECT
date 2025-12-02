@@ -35,17 +35,17 @@
     "text": "After looking at all the different kinds of delays, it is time to turn to something even more annoying: flights that get canceled. A delay may disrupt your schedule, but a cancellation can completely mess up your plans, especially if you have a connecting flight or a tight itinerary. So before ending this report, let’s take a look at how common cancellations were in October 2018 and what usually caused them.\n\n\nDuring October 2018, there were 616,128 scheduled flights across the United States, and among them, 4,485 flights were canceled. While this number is small compared with the total volume of flights, it is still large enough to affect many travelers nationwide.\n\n\n\n\nNow that we know the number of flight cancellations, the next step is to understand the reasons for flight cancellations and which airports are most affected.\nAmong the top 20 airports with the most flight cancellations, the weather is obviously the main reason. Many airports with the largest number of flight cancellations, such as Dallas/Fort Worth, Charlotte, Chicago O’Hare, Atlanta and Washington Reagan Airport, are all areas with frequent unstable weather in October: thunderstorms in parts of Texas, large areas of low clouds and rainfall on the east coast, and visibility in the Midwest Low. When the weather forecast shows these weather conditions, the possibility of flight cancellations increases, because airlines would rather cancel flights than let delays accumulate in a day.\nA smaller group of airports in the chart are dominated by “Carrier” or “National Air System” reasons. At those airports, cancellations are more about airline operations and congestion than local clouds or rain. If your departure airport appears in this chart, it is worth paying attention to the main reason shown next to it.s had cancellations mainly due to airline-related operational issues rather than external factors.For weather-heavy airports, keep an eye on the forecast and consider booking earlier flights in the day."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "How to Choose Smarter Flights: A Data-Driven Analysis of U.S. Airline Delays and Cancellations (FAA On-Time Performance, October 2018)",
     "section": "",
     "text": "Introduction\nEver stressed about picking a flight? Are you worried about which flight is most likely to be delayed or even canceled?\nYou are not alone!\nThis project analyzes the U.S. Federal Aviation Administration’s (FAA) national flight data set in October 2018 to show you which airlines, airports and dates are most likely to be delayed and canceled.\nWith the help of SQL data analysis and visual charts, you can quickly discover the patterns and make wiser travel choices.\nUse the navigation bar above to explore more insights."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
   }
 ]
