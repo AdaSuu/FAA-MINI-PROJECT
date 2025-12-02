@@ -1,0 +1,16 @@
+---
+title: "How to Choose Smarter Flights: A Data-Driven Analysis of U.S. Airline Delays and Cancellations (FAA On-Time Performance, October 2018)"
+format: html
+---
+
+# Introduction
+
+Ever stressed about picking a flight? Are you worried about which flight is most likely to be delayed or even canceled?
+
+You are not alone!
+
+This project analyzes the U.S. Federal Aviation Administration's (FAA) national flight data set in October 2018 to show you which airlines, airports and dates are most likely to be delayed and canceled.
+
+With the help of SQL data analysis and visual charts, you can quickly discover the patterns and make wiser travel choices.
+
+Use the navigation bar above to explore more insights.
